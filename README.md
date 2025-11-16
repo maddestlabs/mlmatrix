@@ -10,7 +10,7 @@ Example of MLMatrix in Windows Terminal using [Apocalypse CRT](https://github.co
 [![Apocalypse CRT in Windows Terminal](https://raw.githubusercontent.com/maddestlabs/apocalypse-crt/refs/heads/main/screenshots/apocalypse-crt-mlmatrix.jpg 'Apocalypse CRT')](https://youtu.be/ajy2HMS3IYE)
 
 ## Why another Matrix?
-We're actually creating a game that uses similar logic. This project provides a clean base for that other project, TBA. We also wanted a version of cmatrix with custom character support, one that's just as easily available (cmatrix is probably in every Linux distro) but without needing to add a repo. Nim makes that possible. Nim compilation is practically as fast as installing an app from a custom repo.
+We're actually creating a game that uses similar logic. This project provides a clean base for that other project, [ZERORAIN](https://github.com/maddestlabs/zerorain). We also wanted a version of cmatrix with custom character support, one that's just as easily available (cmatrix is probably in every Linux distro) but without needing to add a repo. Nim makes that possible. Nim compilation is practically as fast as installing an app from a custom repo.
 
 ## Features
 - Made with Nim, compilation takes maybe 2 seconds.
