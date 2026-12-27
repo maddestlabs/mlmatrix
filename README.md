@@ -1,5 +1,5 @@
 # MLMatrix
-MLMatrix is almost like [cmatrix](https://github.com/abishekvashok/cmatrix), but made in [Nim](https://nim-lang.org/) with lots of help from ML (Machine Learning, or AI). Specifically, [Claude](https://claude.ai/new) was used to write the initial code and then, for troubleshooting and adding features.
+MLMatrix is almost like [cmatrix](https://github.com/abishekvashok/cmatrix), but made in [Nim](https://nim-lang.org/) and relying on unicode for classic movie symbols.
 
 Try it out and and easily configure it via JavaScript (converted via Claude): [Web version](https://maddestlabs.github.io/mlmatrix/)
 
@@ -14,7 +14,7 @@ We're actually creating a game that uses similar logic. This project provides a 
 
 ## Features
 - Made with Nim, compilation takes maybe 2 seconds.
-- Zero dependencies. Compilation is super easy. No need to install anything except Nim.
+- Zero dependencies. Compilation is super easy. No need to install anything except Nim. Only 192kb.
 - Uses Unicode for classic movie symbols so a special font isn't needed.
 
 ## Installation
